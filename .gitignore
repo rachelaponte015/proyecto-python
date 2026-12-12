@@ -1,0 +1,23 @@
+# Variables de entorno 
+.env
+
+# Caché y archivos compilados de Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Entornos virtuales
+venv/
+.venv/
+env/
+
+# Configuración local de VS Code
+.vscode/
+
+# Carpetas de compilación (.exe)
+build/
+dist/
+*.spec
+
+# Archivos ocultos de Windows
+Thumbs.db
