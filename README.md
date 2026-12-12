@@ -25,7 +25,7 @@ Aplicación desarrollada en Python con conexión a MySQL para administrar usuari
 
 1. **Clonar el repositorio:**
    ```bash
-   git clone <URL_DE_TU_REPOSITORIO>
+   git clone https://github.com/rachelaponte015/proyecto-python.git
    cd proyecto-python
    ```
 
